@@ -1,4 +1,4 @@
-# Write-ups & Hardware Research
+# Write-ups & Research
 
 Collection of CTF write-ups, hardware analyses, and authored challenges.
 

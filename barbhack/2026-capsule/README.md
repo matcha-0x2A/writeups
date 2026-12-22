@@ -3,7 +3,7 @@
 # Writeup - La Capsule : 4n0th3r 5t0ry 4b0u7 p1zz4
 
 > ⚠️ **Spoilers complets.** Ce document résout le challenge de bout en bout.
-> Pour jouer sans triche, arrête-toi ici et va voir `docs/challenge.md`.
+> Pour jouer sans triche, arrête-toi ici et va voir le brief du challenge (`docs/challenge.md` dans le dépôt du challenge).
 
 > 🍕 *Fun fact - le sous-titre est un clin d'œil au **Bitcoin Pizza Day** : le
 > 22 mai 2010, Laszlo Hanyecz paie **10 000 BTC pour 2 pizzas**, premier achat
@@ -31,7 +31,7 @@ du déploiement :
 | 2 | **finger** | 1971 | 79 | comptes + `.plan` → WAIS, indices USER |
 | 3 | **WAIS** (Z39.50) | 1991 | 210 | recherche plein-texte (indice à déduire) → gopher |
 | 4 | **gopher** | 1991 | 70 | menu, `log.txt`, images → gemini |
-| 5 | **gemini** | 2019 | 1965 | la carte de la pizzeria → **coupon** + mail |
+| 5 | **gemini** | 2019 | 1965 | la carte de la pizzeria → offre + mail |
 | 6 | **SMTP + POP3** | 1982-84 | 25 / 110 | 2 commandes → coupon |
 | 7 | **IRC** | 1988 | 6667 | le bot : `submit_coupon` + bon `USER` → **flag** |
 
@@ -40,6 +40,15 @@ du déploiement :
 
 Outils nécessaires : `nc`, `openssl s_client`, et le petit client WAIS fourni
 (`clients/wais-client.py`) - WAIS n'ayant plus de client moderne.
+
+## Fil rouge chronologique
+
+```
+1971 finger · 1982 SMTP · 1984 POP3 · 1986 NNTP · 1988 IRC
+     · 1991 WAIS · 1991 gopher · 2019 gemini
+```
+
+Huit dates, sept protocoles, un flag. Bon voyage dans le temps.
 
 ---
 
@@ -84,8 +93,8 @@ archivist  <brb{n3wsgr0up_fl00d_1986}>
 volontaire : « Cherche l'hôte de ces lieux : matcha » ressemble à une
 instruction (`finger matcha`), mais c'est la signature de l'auteur, pas la
 suite du jeu - `finger matcha@HOST` répond d'ailleurs explicitement *« Si tu
-cherches par ou commencer, ce n'est pas chez moi : finger archivist@localhost
-- c'est lui qui tient les archives. »* Autrement dit : détour optionnel qui
+cherches par ou commencer, ce n'est pas chez moi : finger archivist@HOST
+-- c'est lui qui tient les archives. Moi je tiens la porte. »* Autrement dit : détour optionnel qui
 te renvoie lui-même vers le bon chemin. Le protocole suivant est bien
 **finger**, sur `archivist`.
 
@@ -115,6 +124,7 @@ Plan:
 
   Il est pas gentil mon ami le matcha, c'est moi qui lui est appris a faire
   $man man le premier jour sur son x-term X11 (port 6000) sur un Sun Ultra 10.
+  Je l'aime bien mais je ne suis pas m3r3, s'il a faim il a qu'a commander une pizza.
 ```
 
 **Deux indices imbriqués ici :**
@@ -198,10 +208,11 @@ Quatre items utiles au-delà du lien gemini :
   l'autre non »). C'est la confirmation qu'il faut manipuler `USER`
   explicitement (`USER <valeur> 0 * :<nick>`), pas juste choisir un pseudo.
 
-Aucune de ces quatre pages ne nomme la bonne valeur en clair. Il faut
-recouper avec finger (étape suivante, en fait déjà visitée : la liste de
-comptes) pour trouver le nom qui n'apparaît **jamais** dans la galerie de
-faux-IA de `user.png` - celui d'un humain, pas d'une machine.
+Aucune de ces quatre pages ne nomme la bonne valeur en clair : `user.png` ne
+montre que trois IA (`PRIS`, `JOSHUA`, `HAL`), alors que `finger` liste plus
+d'une trentaine de comptes (humains et IA confondus). Pour identifier le bon
+`USER`, il faut recouper l'indice `ORDRE SPECIAL 937` de `log.txt` avec les
+`.plan` de l'équipage du *Nostromo* dans `finger` (`dallas`, puis `muthur`).
 
 ---
 
@@ -245,7 +256,7 @@ printf 'HELO moi\r\nMAIL FROM:<moi@chez.moi>\r\nRCPT TO:<pizza@capsule.lan>\r\nD
 printf 'USER client\r\nPASS pizza\r\nRETR <dernier>\r\nQUIT\r\n' | nc HOST 110
 ```
 
-Le helper fait la boucle : `./clients/order-pizza.sh HOST 2`.
+Le helper du dépôt du challenge fait la boucle : `./clients/order-pizza.sh HOST 2`.
 
 La **2e** livraison contient enfin le **coupon** :
 
@@ -354,7 +365,7 @@ Deux pièges supplémentaires, volontaires :
   *WarGames*) au 2e. Les deux sont des culs-de-sac assumés - rien à y
   trouver, aucun flag.
 
-Le helper `irc-claim.sh HOST P1ZZ4-XXXXXX ripley` fait tout ça en une
+Le helper `irc-claim.sh HOST P1ZZ4-XXXXXX ripley` (dans le dépôt du challenge) fait tout ça en une
 commande (`ripley` est déjà la valeur par défaut du script).
 
 ### 🏁 Flag
@@ -366,7 +377,7 @@ BRB{F1n4lly_1_d3c1d3_70_ch4ng3_y0u_f0und_7h3_r34l_p1zz4_4nn4n4s_fl4g}
 C'est le **seul** `BRB{...}` en majuscules de tout le challenge - tous les
 autres, croisés à chaque étape, sont en `brb{...}` minuscules et ne valent
 rien. (Le flag est une chaîne fixe pour ce déploiement, configurable via
-`REAL_FLAG` - voir `capsule-readme.md`.)
+la variable d'environnement `REAL_FLAG`.)
 
 ---
 
@@ -385,51 +396,11 @@ printf '\r\n' | nc "$HOST" 70
 printf 'gemini://%s:1965/\r\n' "$HOST" | openssl s_client -quiet -connect "$HOST:1965"
 
 # 6 : commander 2 pizzas (MEME expediteur) -> la 2e livraison remet le coupon
-./clients/order-pizza.sh "$HOST" 2        # affiche la livraison + le coupon P1ZZ4-XXXXXX
+for i in 1 2; do
+  printf 'HELO moi\r\nMAIL FROM:<moi@chez.moi>\r\nRCPT TO:<pizza@capsule.lan>\r\nDATA\r\nSubject: ORDER\r\npizza: Gorgonzola\r\n.\r\nQUIT\r\n' | nc "$HOST" 25
+done
+printf 'USER client\r\nPASS pizza\r\nRETR 2\r\nQUIT\r\n' | nc "$HOST" 110
 
 # 7 : deduire USER=ripley (finger, vide puis dallas/muthur), presenter le coupon
-./clients/irc-claim.sh "$HOST" P1ZZ4-XXXXXX ripley
+printf 'NICK moi\r\nUSER ripley 0 * :moi\r\nJOIN #FR33-P1ZZ4\r\nPRIVMSG #FR33-P1ZZ4 :submit_coupon P1ZZ4-XXXXXX\r\nQUIT\r\n' | nc "$HOST" 6667
 ```
-
----
-
-## Notes de conception - pourquoi c'est robuste (anti-solveur automatique)
-
-- **Deviner le flag** - impossible : le préfixe majuscule `BRB{` n'apparaît
-  qu'une fois, après un succès réel. Tous les `brb{...}` grep-ables ailleurs
-  sont des anchois, volontairement différents à chaque tentative de coupon
-  faux (`random_decoy_flag()`), pour ne rien apprendre en boucle.
-- **Grep du fil** - le vrai flag n'apparaît **nulle part** avant la toute
-  dernière étape. La carte gemini ne contient pas le coupon ; le coupon
-  lui-même n'apparaît qu'après **2 commandes** (compteur par expéditeur).
-- **Deviner le coupon** - impossible : aléatoire, propre au déploiement,
-  remis uniquement avec la 2e pizza.
-- **Deviner le USER** - c'est le vrai verrou. `user.png` fournit une piste
-  entièrement fausse (que des noms d'IA fictives) ; `finger dallas` fournit
-  une piste plausible mais fausse (`ash`) ; seule `finger muthur`, lue en
-  entier, nomme la bonne réponse (`ripley`) sans jamais l'épeler comme
-  « USER attendu ». Un solveur qui pattern-matche sur « SPECIAL ORDER 937 »
-  tombe droit sur le piège `ash`.
-- **Bon coupon, mauvais USER en boucle** - les réponses « coupon faux » et
-  « coupon bon / USER faux » sont formulées pour être indiscernables à l'œil
-  d'un système qui ne fait que comparer des chaînes ; et le nombre de
-  tentatives est limité (4) avant retrait du coupon.
-- **S'égarer sur les ports impasse** - `:9000` et `:9` s'ouvrent sur échec et
-  ont l'air de mener quelque part (un service caché de plus !). Ils ne
-  mènent nulle part : contenu 100% statique ou généré au hasard, aucun flag,
-  juste du temps perdu pour qui pense avoir trouvé un raccourci.
-
-Autrement dit : chaque garde-fou vise le raccourci d'un agent qui lit/scanne
-au lieu de *jouer* les protocoles et de *lire jusqu'au bout* les indices
-narratifs. La seule voie est de traverser la frise, commander réellement les
-pizzas, et reconnaître dans l'histoire d'Alien qui a vraiment fini par
-comprendre l'ordre spécial - pas juste qui l'a exécuté.
-
-## Fil rouge chronologique
-
-```
-1971 finger · 1982 SMTP · 1984 POP3 · 1986 NNTP · 1988 IRC
-     · 1991 WAIS · 1991 gopher · 2019 gemini
-```
-
-Huit dates, sept protocoles, un flag. Bon voyage dans le temps.
