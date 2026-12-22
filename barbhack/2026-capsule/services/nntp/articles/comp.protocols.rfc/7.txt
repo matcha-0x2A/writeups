@@ -1,0 +1,75 @@
+From: archivist@capsule.lan (L'Archiviste)
+Newsgroups: comp.protocols.rfc,net.capsule.announce
+Subject: Bibliographie de la capsule (2/2) : de SMTP a IRC, et gemini l'apatride
+Message-ID: <biblio-2@capsule.lan>
+Date: Tue, 7 Apr 1987 11:07:00 GMT
+Organization: La Capsule
+X-Newsreader: rn 4.4
+
+Seconde moitie. Rappel : la frise se joue dans l'ordre chronologique des
+INVENTIONS, pas des numeros de RFC.
+
+SMTP (1982) -- port 25
+  RFC 788  (nov. 1981) premiere version.
+  RFC 821  (aout 1982) Simple Mail Transfer Protocol, Jon Postel. Celle
+                       qu'on implemente : HELO, MAIL FROM, RCPT TO, DATA,
+                       le point seul sur sa ligne, RSET, NOOP, VRFY, QUIT.
+  RFC 822  (aout 1982) le FORMAT du message (en-tetes, ligne vide, corps),
+                       David Crocker. Deux RFC le meme mois : le transport
+                       et le contenu, separes proprement. C'est cette
+                       separation qui fait que Usenet a pu reutiliser le
+                       format (RFC 1036) sans reutiliser le transport.
+  RFC 1341 / 2045-2049 MIME, quand le texte 7 bits n'a plus suffi.
+  RFC 2821 (2001) puis RFC 5321 (oct. 2008) : ESMTP, la version actuelle.
+  Detail d'epoque : VRFY servait a verifier une adresse. Tous les serveurs
+  du monde l'ont desactive quand les spammeurs s'en sont servis pour
+  enumerer les boites.
+
+POP (1984) -- port 110
+  RFC 918  (oct. 1984) Post Office Protocol. Le principe : la machine du
+                       lecteur n'est pas toujours allumee, il lui faut une
+                       boite chez quelqu'un d'autre.
+  RFC 937  (fev. 1985) POP2.
+  RFC 1081 (nov. 1988) POP3.
+  RFC 1939 (mai 1996)  POP3, STD 53. La version definitive, celle qu'on
+                       implemente : USER, PASS, STAT, LIST, UIDL, TOP,
+                       RETR, DELE, RSET, NOOP, QUIT, CAPA.
+  A retenir : TOP <n> lit les EN-TETES sans le corps. Pour trier une boite,
+  c'est la commande qui fait gagner du temps.
+
+IRC (1988) -- port 6667
+  RFC 1459 (mai 1993)  Internet Relay Chat Protocol, Jarkko Oikarinen &
+                       Darren Reed. Ecrit cinq ans apres l'invention, en
+                       Finlande, pour remplacer le "talk" multi-utilisateur.
+  RFC 2810 architecture / 2811 canaux / 2812 client / 2813 serveur
+                       (avr. 2000) : la RFC 1459 decoupee en quatre.
+  On implemente le minimum client : NICK, USER, JOIN, PART, NAMES, PRIVMSG,
+  PING/PONG, QUIT. Il faut NICK *et* USER avant tout le reste, sinon 451.
+
+GEMINI (2019) -- port 1965
+  Aucune RFC. Aucun draft IETF. C'est VOULU : le projet refuse le processus
+  de normalisation classique et publie sa specification en gemtext, chez
+  lui, versionnee a la main (v0.16.x).
+    gemini://geminiprotocol.net/docs/specification.gmi
+  Le protocole s'appuie quand meme sur des RFC pour ses fondations :
+    RFC 8446 (aout 2018) TLS 1.3 -- obligatoire, certificats auto-signes
+                         assumes (TOFU : trust on first use).
+    RFC 3986 (janv. 2005) URI.
+  Une requete = une URL absolue en CRLF. Une reponse = une ligne de statut
+  "<code> <meta>" puis le corps. Le port 1965 est un clin d'oeil a Gemini 3,
+  premiere capsule spatiale a deux places.
+
+TRANSVERSE, sous toute la frise
+  RFC 793  (sept. 1981) TCP, remplacee par la RFC 9293 (aout 2022) apres
+                        quarante ans de bons et loyaux services.
+  RFC 854  (mai 1983)   TELNET. Le protocole que vous croyez utiliser quand
+                        vous faites "nc host 119". (Vous ne l'utilisez pas :
+                        nc n'envoie aucune negociation IAC. Tant mieux.)
+  RFC 1738 (dec. 1994)  URL. gopher:, wais:, mailto:, news: y sont tous.
+
+Bref : sept protocoles, six decennies, et une seule etape sans RFC.
+
+Tampon de la bibliotheque : brb{rfc_b1bl10_c4psul3_2}
+
+--
+"Il faut que ca marche." -- RFC 1925, verite n.1

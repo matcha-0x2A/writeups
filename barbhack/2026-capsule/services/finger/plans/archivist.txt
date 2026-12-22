@@ -1,0 +1,25 @@
+Login: archivist                        Name: L'Archiviste de la Capsule
+Directory: /home/archivist              Shell: /bin/csh
+Never logged in.                        No unread mail.
+
+Plan:
+  Tu viens de Usenet. Bien. On remonte encore le temps.
+  1971 : finger. Tu y es. Ce que tu lis la, c'est mon .plan.
+  (Souvenir grave dans le plan : brb{f1ng3r_th3_pl4n_1971})
+
+  J'ai archive les prochaines coordonnees dans WAIS (Wide Area
+  Information Servers, 1991) - l'ancetre des moteurs de recherche
+  plein-texte, sur le port 210.
+
+    Serveur   : __HOST__:__WAIS_PORT__
+    Base      : capsule
+    Recherche : le premier UNIX de mon ami
+
+  Pas de client WAIS moderne sous la main ? On en fournit un :
+    python3 clients/wais-client.py __HOST__ __WAIS_PORT__ capsule <recherche>
+
+  Il est pas gentil mon ami le matcha, c'est moi qui lui est appris a faire $man man le
+  premier jour sur son x-term X11 (port 6000) sur un Sun Ultra 10. Je l'aime bien
+  mais je ne suis pas m3r3, s'il a faim il a qu'a commander une pizza.
+
+No unread mail, mais un post-it colle a l'ecran : brb{n0_unr34d_m41l_h3r3}

@@ -1,0 +1,20 @@
+Login: sarah                            Name: Sarah Connor
+Directory: /home/losangeles              Shell: /bin/sh
+Fonction : serveuse                      Statut : cible
+
+Plan:
+  Jeune femme ordinaire, serveuse sans histoire particuliere, jusqu'a
+  ce qu'elle decouvre etre poursuivie par un tueur qu'aucune police ne
+  parvient a arreter -- et qu'un inconnu, arrive de nulle part, lui
+  affirme venir du futur pour la proteger.
+
+  Ce qui fait d'elle une cible n'est pas ce qu'elle est au moment des
+  faits, mais ce qu'elle deviendra : la mere d'un enfant qui n'est pas
+  encore ne. Le film construit toute sa tension sur ce decalage entre
+  une vie banale et une importance strategique qu'elle ignore
+  totalement au depart.
+
+Trouve sur un repondeur telephonique : brb{s4r4h_c0nn0r_t4rg3t}
+
+--
+"The unknown future rolls toward us." -- Sarah, dans la suite du film

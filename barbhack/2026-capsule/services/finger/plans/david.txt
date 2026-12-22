@@ -1,0 +1,23 @@
+Login: david                            Name: David Lightman
+Directory: /home/seattle                Shell: /bin/sh
+Fonction : lyceen, bidouilleur           Statut : recherche par le FBI (temporairement)
+
+Plan:
+  Adolescent passionne d'informatique, plus interesse par explorer les
+  systemes distants que par ses cours. En cherchant a se connecter au
+  serveur d'un editeur de jeux video pour tester ses titres en avance,
+  tombe par un scan de numeros sur un systeme different -- celui du
+  WOPR, qu'il prend pour une simple demo de jeux.
+
+  Lance sans le savoir une simulation de guerre thermonucleaire globale
+  que le systeme militaire interprete comme une attaque reelle
+  imminente. Doit alors retrouver le concepteur du systeme, le
+  Dr. Falken, pour stopper ce qu'il a mis en route par accident.
+
+  Le personnage a contribue a populariser l'image du hackeur adolescent
+  bien avant que le terme n'entre dans le vocabulaire courant.
+
+Trouve sur le modem acoustique : brb{d4v1d_l1ghtm4n_h4ck3r}
+
+--
+"Is this a game, or is it real?" -- David

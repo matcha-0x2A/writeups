@@ -1,0 +1,23 @@
+From: archivist@capsule.lan (L'Archiviste)
+Newsgroups: net.capsule.announce
+Subject: [ANNONCE] La Capsule temporelle est ouverte
+Message-ID: <capsule-1@__HOST__>
+Date: Mon, 06 Apr 1987 09:14:00 GMT
+
+Salut net.*,
+
+On a scelle une capsule temporelle des protocoles oublies et on la
+rouvre au public. Le principe : chaque protocole te donne l'adresse
+du suivant. Une vraie frise chronologique d'Internet, jouable.
+
+Tu es a l'entree, sur Usenet (NNTP, 1986). L'etape suivante remonte
+encore plus loin, en 1971 : le protocole finger.
+
+  Cherche l'hôte de ces lieux : matcha
+
+Cadeau de bienvenue pour les nouveaux : brb{us3n3t_n3v3r_d13s}
+
+Bonne remontee dans le temps.
+--
+archivist  <brb{n3wsgr0up_fl00d_1986}>
+"Le protocole survit a l'interface."

@@ -1,0 +1,25 @@
+Login: dallas                           Name: Dallas
+Directory: /nostromo/bridge             Shell: /bin/sh
+Fonction : capitaine                    Statut : porte disparu
+
+Plan:
+  Commandant du Nostromo. Reveille en catastrophe avec le reste de
+  l'equipage par un signal de detresse qu'il decide de suivre malgre
+  son intuition -- c'est dans le contrat, la compagnie ne discute pas
+  les clauses de reveil anticipe.
+
+  Seul dans la salle des procedures speciales, il finit par interroger
+  directement l'ordinateur de bord sur les ordres reels de la mission.
+  Quelques minutes plus tard il s'enfonce dans les conduits d'aeration
+  avec un lance-flammes pour rabattre la creature vers un sas, et n'en
+  ressort pas.
+
+  Ce qu'il a lu ce jour-la sur l'ecran de MU/TH/UR, personne d'autre a
+  bord ne l'a vu avant Ripley -- bien plus tard, et par un autre chemin.
+
+Trouve dans le journal de bord, requete horodatee : brb{d4ll4s_sp3c14l_ord3r_937}
+
+--
+"SCIENCE OFFICER ASH SPECIAL ORDER 937 ... PRIORITY ONE ... ALL OTHER
+CONSIDERATIONS SECONDARY ... CREW EXPENDABLE." -- ce que Dallas a lu,
+ce jour-la, sur l'ecran de MU/TH/UR

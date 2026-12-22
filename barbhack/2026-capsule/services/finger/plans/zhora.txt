@@ -1,0 +1,23 @@
+Login: zhora                            Name: Zhora Salome
+Directory: /home/nexus6/off-world       Shell: /bin/sh
+Serie : Nexus-6, escouade combat        Incept : 12 juin 2016
+
+Plan:
+  Formee pour les escadrons de choc off-world, elle se planque a Los
+  Angeles comme danseuse exotique au Snake Pit Club, numero avec un
+  serpent artificiel (le meme serpent, tracable jusqu'a son fabricant,
+  est l'indice qui permet a Deckard de la localiser).
+
+  Deckard la fait passer pour un inspecteur syndical avant de la
+  demasquer au Voight-Kampff improvise. Elle s'enfuit a travers des
+  vitrines de mannequins -- une des poursuites les plus citees du film,
+  visuellement, pour la maniere dont les mannequins brouillent la
+  frontiere entre elle et eux.
+
+  Abattue par Deckard dans la rue, sous les yeux de Gaff, qui prononce
+  alors sa ligne la plus celebre (voir le .plan de gaff).
+
+Sur l'etiquette du costume de scene : brb{zh0r4_sn4k3_p1t}
+
+--
+"Am I supposed to make something up, or do you want the truth?"

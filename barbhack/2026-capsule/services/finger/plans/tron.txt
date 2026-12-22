@@ -1,0 +1,25 @@
+Login: tron                             Name: Tron (programme d'Alan Bradley)
+Directory: /grid/programs               Shell: /bin/sh
+Fonction : programme de securite        Statut : combattant pour les users
+
+Plan:
+  Programme de securite ecrit par Alan Bradley (employe ENCOM, cote
+  utilisateur) pour surveiller les communications et proteger les
+  autres programmes contre la censure du systeme. A l'interieur de la
+  Grille, il porte le nom et une partie de l'apparence de son
+  programmeur -- convention du film : chaque programme "ressemble" a
+  la personne qui l'a ecrit.
+
+  Rejoint Flynn pour affronter le Master Control Program, qui a pris le
+  controle du systeme et emprisonne ou "derez" les programmes qui lui
+  desobeissent. Le combat aux disques d'identite, arme et outil de
+  stockage a la fois, est devenu une des images les plus citees du
+  film.
+
+  A donne son nom au film entier -- rare pour un personnage secondaire
+  au depart du scenario.
+
+Trouve grave sur le disque : brb{tr0n_s3curity_pr0gr4m}
+
+--
+"I fight for the users!" -- Tron

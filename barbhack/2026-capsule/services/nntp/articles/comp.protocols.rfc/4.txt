@@ -1,0 +1,47 @@
+From: callon@ietf.example (R. Callon)
+Newsgroups: comp.protocols.rfc
+Subject: RFC 1925 -- Les douze verites du reseau
+Message-ID: <1925@capsule.lan>
+Date: Mon, 1 Apr 1996 00:01:00 GMT
+Organization: Le club du 1er avril
+X-Newsreader: tin 1.3
+
+RFC 1925, "The Twelve Networking Truths", 1er avril 1996. C'est une blague.
+C'est aussi le texte le plus cite en reunion d'architecture depuis 30 ans,
+parce que tout y est vrai.
+
+  (1) Il faut que ca marche.
+
+  (2) Peu importe la force avec laquelle vous poussez et la priorite que
+      vous donnez : le temps de propagation ne descendra pas.
+
+  (3) Avec assez de poussee, les cochons volent tres bien. Ce n'est pas
+      forcement une bonne idee : il y a le decollage, l'atterrissage, et
+      les degats quand ils passent au-dessus de vous.
+
+  (4) Un raccourci suffisamment ingenieux se paie deux fois.
+
+  (6) Il est plus facile de deplacer un probleme (par exemple en le
+      deplacant vers une autre partie de l'architecture globale) que de
+      le resoudre.
+    (6a) Il est toujours possible d'ajouter un niveau d'indirection.
+
+  (7) Il est toujours quelque chose.
+    (7a) Bien, vite, pas cher : choisissez-en deux.
+
+  (8) Il est plus complique qu'il n'y parait.
+
+  (11) Toute vieille idee sera reproposee sous un autre nom et une autre
+       presentation, que ca marche ou non.
+
+  (12) Dans un protocole, la perfection est atteinte non pas quand il n'y
+       a plus rien a ajouter, mais quand il n'y a plus rien a retirer.
+
+La verite (11) explique a elle seule la moitie de cette capsule : gopher
+est revenu sous le nom de gemini, et WAIS reviendra bien un jour sous un
+nom a la mode.
+
+Note de l'archiviste : brb{rfc1925_tw3lv3_truths}
+
+--
+"Il faut que ca marche." Verite n.1, et la seule qui compte.

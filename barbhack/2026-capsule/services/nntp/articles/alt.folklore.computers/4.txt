@@ -1,0 +1,53 @@
+From: geekport@be.example (un possesseur de BeBox)
+Newsgroups: alt.folklore.computers,comp.sys.be.misc
+Subject: BeBox et BeOS -- le systeme qui avait dix ans d'avance et zero part de marche
+Message-ID: <bebox-geekport@capsule.lan>
+Date: Tue, 15 Oct 1996 19:03:00 GMT
+Organization: Be Inc., Menlo Park
+X-Newsreader: nn 6.5
+
+Puisqu'on parle de machines mortes, parlons de la meilleure.
+
+LA MACHINE. BeBox, octobre 1995. Jean-Louis Gassee, vire d'Apple, monte Be
+Inc. et sort une station bi-processeur PowerPC 603 a 66 MHz (puis 133).
+Bi-processeur en 1995, sur un bureau, pas dans une salle machine.
+
+Deux details que personne n'a refaits depuis :
+
+  * Les "Blinkenlights". Deux colonnes de LED en facade, une par CPU,
+    affichant la charge en temps reel. Pas un gadget : on voyait d'un coup
+    d'oeil si le systeme repartissait bien le travail. Aucune machine
+    moderne ne donne cette information aussi vite.
+
+  * Le GeekPort. Un port DB-37 a l'arriere, documente, avec du numerique,
+    de l'analogique, du 5V et du 12V protege par fusible, cable directement
+    sur le bus. Fourni POUR que l'acheteur branche ses propres montages.
+    Un constructeur qui livre une machine avec une porte ouverte dessus et
+    une doc pour s'en servir. En 1995.
+
+LE SYSTEME. BeOS, concu pour le multimedia, sans compatibilite a trainer :
+multithread partout, preemptif, et surtout BFS, le systeme de fichiers de
+Dominic Giampaolo -- 64 bits, journalise, avec des ATTRIBUTS arbitraires
+sur chaque fichier et des REQUETES vivantes dessus. Ton dossier de mails
+etait litteralement une requete sur le systeme de fichiers. On etait en
+1997. Spotlight arrivera en 2005, chez Apple, ou Giampaolo aura ete
+embauche entre-temps.
+
+La demo qui tuait dans les salons : huit videos lues simultanement,
+redimensionnees, pivotees, pendant qu'on compilait. Sur un bi-603.
+
+LA FIN. 1996 : Apple cherche un nouveau systeme et regarde Be. Gassee
+demande 275 millions, Apple en propose 125, et va acheter NeXT a la place.
+Steve Jobs revient chez Apple, la suite est connue. Be tient sur BeOS R5
+Personal Edition (2000), telechargeable gratuitement, qui s'installait
+dans un simple FICHIER sur une partition Windows -- meilleure idee de
+distribution de la decennie. Les actifs partent chez Palm en 2001.
+
+Aujourd'hui : Haiku, la reimplementation libre, tourne et se telecharge.
+Le systeme a survecu a l'entreprise. Comme les protocoles de cette capsule
+ont survecu a leurs clients.
+
+Trouve dans le GeekPort : brb{b30s_g33kp0rt_bl1nk3nl1ghts}
+
+--
+"Le materiel meurt, le systeme de fichiers a des idees." -- BFS, 1997

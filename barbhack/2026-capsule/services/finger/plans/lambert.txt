@@ -1,0 +1,22 @@
+Login: lambert                          Name: Lambert
+Directory: /nostromo/navigation          Shell: /bin/sh
+Fonction : navigatrice                  Statut : disparue pres du sas
+
+Plan:
+  Navigatrice du Nostromo, la plus franche de l'equipage sur les
+  probabilites de survie a chaque etape -- rarement optimiste, mais
+  rarement dans le faux non plus.
+
+  Vote pour la quarantaine au retour de l'equipe d'exploration ; Ash
+  passe outre. Participe ensuite a la traque de la creature dans les
+  conduits avec le detecteur de mouvement -- l'appareil peine a
+  distinguer les sources de signal a courte portee, et personne ne
+  comprend pourquoi avant qu'il ne soit trop tard.
+
+  Rattrapee pres du sas d'evacuation, alors que Ripley tente de
+  lancer la sequence de la navette sans elle.
+
+Trouve dans le journal de vol, derniere entree : brb{l4mb3rt_m0t10n_tr4ck3r}
+
+--
+"You did see it, the thing on Kane's face, didn't you?" -- Lambert, a Ash

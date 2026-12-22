@@ -1,0 +1,30 @@
+Login: gaff                             Name: Gaff (nom complet jamais donne)
+Directory: /home/lapd/blade-runners     Shell: /bin/csh
+Badge LAPD : liaison Bryant             Langue : Cityspeak
+
+Plan:
+  Detective, bras droit (ou surveillant ?) du capitaine Bryant. Parle
+  le Cityspeak, ce melange de japonais, espagnol, allemand, hongrois et
+  francais qui sert de langue de rue en 2019. Deckard le comprend mal ;
+  Gaff, lui, comprend tout.
+
+  Son art : l'origami. Il en laisse un peu partout ou il passe --
+  un poulet en papier apres la mort de Zhora, un bonhomme allume avec
+  une erection apres l'interrogatoire de Rachael, et surtout : une
+  licorne, trouvee par Deckard sur le pas de sa porte a la toute
+  derniere scene. La meme forme, exactement, que celle du reve de
+  Deckard -- reve que Deckard n'a jamais raconte a personne.
+
+  Ligne culte, juste apres avoir laisse filer Deckard et Rachael :
+    "It's too bad she won't live. But then again, who does?"
+  (Prononcee apres avoir tue Zhora dans une scene precedente -- la
+  reprise ici est un echo delibere.)
+
+  S'il savait, il ne l'a jamais dit. C'est toute la question du film.
+
+Grave dans le pliage : brb{g4ff_0r1g4mi_un1c0rn}
+
+--
+"You've done a man's job, sir." -- Gaff, a Deckard
+
+Rien d'autre a gratter ici. Le pliage s'arrete la.

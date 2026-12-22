@@ -1,0 +1,22 @@
+Login: kane                             Name: Kane
+Directory: /nostromo/command             Shell: /bin/sh
+Fonction : officier en second            Statut : deces en salle a manger
+
+Plan:
+  Officier en second, le premier a descendre dans l'epave alienigene
+  qui emet le signal de detresse. Se penche sur un oeuf ouvert par
+  curiosite professionnelle -- exactement ce qu'un protocole de
+  quarantaine est cense empecher, et qu'Ash, charge de le faire
+  respecter, n'empeche pourtant pas.
+
+  Ramene a bord dans le coma, une forme accrochee au visage, malgre
+  l'objection immediate de Ripley au niveau du sas -- objection
+  cassee par Ash, qui outrepasse la procedure pour le laisser entrer.
+
+  Se reveille sans sequelle apparente. Le diner qui suit est le
+  dernier repas normal de tout l'equipage.
+
+Trouve sur le rapport medical incomplet : brb{k4n3_f4c3hugg3r_qu4r4nt1n3}
+
+--
+"I can't eat this." -- Kane, juste avant

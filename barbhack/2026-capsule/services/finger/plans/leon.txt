@@ -1,0 +1,23 @@
+Login: leon                             Name: Leon Kowalski
+Directory: /home/nexus6/off-world       Shell: /bin/sh
+Serie : Nexus-6, combat/chargeur        Incept : 10 avril 2017
+
+Plan:
+  Le plus recent des quatre incepte, et le plus lent au test
+  Voight-Kampff : la toute premiere scene du film est son interrogatoire
+  rate chez Tyrell, qui declenche la chasse. Employe comme manutentionnaire
+  (loader) dans une centrale nucleaire avant sa fuite -- couverture
+  choisie pour la force physique du modele combat.
+
+  Traque Deckard en retour et manque de le tuer a mains nues ("Wake up,
+  time to die" -- non, cette ligne est a Pris ; Leon, lui, ne dit presque
+  rien avant de frapper). Sauve in extremis par Rachael, qui abat Leon
+  avec l'arme de service de Deckard -- premiere fois qu'un replicant est
+  tue par un autre replicant dans le film.
+
+  Sa photo trouvee dans sa chambre (indice de l'enquete) mene a Zhora.
+
+Trouve dans la photo froissee : brb{l30n_ph0t0_cl43}
+
+--
+"Painful to live in fear, isn't it?" -- Leon, a Deckard

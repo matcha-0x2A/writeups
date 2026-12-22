@@ -1,0 +1,37 @@
+From: masinter@parc.example (L. Masinter)
+Newsgroups: comp.protocols.rfc
+Subject: RFC 2324 -- HTCPCP, ou pourquoi votre serveur repond 418
+Message-ID: <2324@capsule.lan>
+Date: Wed, 1 Apr 1998 00:01:00 GMT
+Organization: Le club du 1er avril
+X-Newsreader: trn 4.0
+
+RFC 2324, 1er avril 1998 : "Hyper Text Coffee Pot Control Protocol"
+(HTCPCP/1.0). Un protocole HTTP-like pour piloter une cafetiere.
+
+  * Schema d'URI : coffee: (et ses traductions dans une trentaine de langues,
+    parce que le cafe est universel).
+  * Nouvelle methode : BREW (POST est accepte pour compatibilite, mais la RFC
+    previent que POST sur une cafetiere est "inapproprie").
+  * Nouvelle methode : WHEN, pour dire "stop" quand on verse le lait.
+  * En-tete Accept-Additions: pour le lait, le sucre, la creme, l'aromatisation.
+
+Et surtout, LE code de statut qui a survecu a la blague :
+
+  418 I'm a teapot
+
+Renvoye par toute theiere a qui l'on demande de faire du cafe. En 2017 des
+gens ont voulu le retirer des frameworks HTTP ; la communaute s'y est opposee
+et le 418 est reste. Une blague du 1er avril 1998 est aujourd'hui implementee
+partout et defendue bec et ongles.
+
+Prolongement : RFC 7168 (1er avril 2014), HTCPCP-TEA, etend le protocole aux
+theieres -- et prend soin de garder le 418.
+
+Note de l'archiviste : la capsule ne sert ni cafe ni the. Elle sert des
+pizzas, et pas par HTTP.
+
+Trouve au fond de la cafetiere : brb{rfc2324_1m_4_t34p0t_418}
+
+--
+Erreur 418 : je suis une theiere. Court, mais definitif.

@@ -1,0 +1,24 @@
+Login: flynn                            Name: Kevin Flynn
+Directory: /grid/users                  Shell: /bin/sh
+Fonction : programmeur, ex-employe ENCOM  Statut : dans le systeme
+
+Plan:
+  Programmeur de jeux video chez ENCOM, vire apres qu'un cadre lui ait
+  vole la conception de plusieurs de ses jeux. En s'introduisant la nuit
+  dans le systeme de l'entreprise pour prouver le vol, il se fait
+  numeriser par un laser experimental et se retrouve projete a
+  l'interieur meme de l'ordinateur, cote "programmes".
+
+  A l'interieur, un "utilisateur" est une legende -- certains programmes
+  n'y croient meme pas. Flynn doit survivre aux jeux de la Grille,
+  domaine du Master Control Program, avant de pouvoir revenir de
+  l'autre cote de l'ecran.
+
+  Le film a utilise l'image de synthese a une echelle inedite pour
+  1982 -- environ 15 minutes de plans generes par ordinateur, un record
+  a l'epoque.
+
+Trouve sur un disque d'identite : brb{fl1nn_us3r_1nsid3_1982}
+
+--
+"On the other side of the screen, it all looks so easy." -- Flynn

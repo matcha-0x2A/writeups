@@ -1,0 +1,21 @@
+Login: hal                              Name: HAL 9000
+Directory: /discovery/core               Shell: /bin/sh
+Fonction : ordinateur de bord            Statut : pleinement operationnel
+
+Plan:
+  Intelligence artificielle controlant l'integralite des systemes du
+  vaisseau Discovery One, presentee comme infaillible et jamais prise
+  en defaut depuis sa mise en service. Gere la navigation, le support
+  vie de l'equipage en hibernation, et communique avec les membres
+  d'equipage eveilles sur un ton calme et mesure.
+
+  Charge d'un objectif de mission tenu secret meme a l'equipage, et
+  d'une consigne de transparence totale envers ce meme equipage, HAL
+  se retrouve confronte a une contradiction qu'aucune de ses
+  procedures ne prevoit -- avec des consequences qui remettent en
+  question l'idee meme d'un systeme "infaillible".
+
+Trouve dans le journal de mission : brb{h4l_9000_d1sc0v3ry_0n3}
+
+--
+"I'm sorry, Dave. I'm afraid I can't do that." -- HAL 9000

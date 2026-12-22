@@ -1,0 +1,20 @@
+Login: dave                             Name: David Bowman
+Directory: /discovery/crew               Shell: /bin/sh
+Fonction : commandant de mission         Statut : au-dela de l'infini
+
+Plan:
+  Astronaute, commandant de la mission Discovery One vers Jupiter, aux
+  cotes de Frank Poole et d'un equipage scientifique maintenu en
+  hibernation pour la duree du voyage. Doit faire face, seul, a une
+  defaillance du systeme cense etre la partie la plus fiable du
+  vaisseau : son propre ordinateur de bord.
+
+  Contraint a des decisions radicales pour reprendre le controle de sa
+  mission, il finit par depasser le cadre meme de cette mission
+  d'origine, dans une sequence finale ouverte a de multiples
+  interpretations depuis la sortie du film.
+
+Trouve grave pres du sas d'urgence : brb{d4v3_b0wm4n_p0d_b4y}
+
+--
+"My God, it's full of stars." -- Bowman, dans le roman associe

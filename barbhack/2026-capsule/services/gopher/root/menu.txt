@@ -1,0 +1,17 @@
+iLa Capsule — annuaire gopher (RFC 1436, 1991)|null
+i |null
+iTu arrives de WAIS. Derniere etape de la frise : la capsule gemini (2019).|null
+iGopher ne sait pas lier gemini nativement. On passe par un item de type 'h'|null
+ipointant vers une URL:, comme le faisaient les passerelles Web des annees 90.|null
+i |null
+hOuvrir la capsule gemini  (gemini://__HOST__:__GEMINI_PORT__/)|URL:gemini://__HOST__:__GEMINI_PORT__/
+0Note de l'archiviste|/note.txt
+i |null
+IVoight-Kampff adapte (image, binaire)|/voight_kampff.png
+i |null
+IUSER (image hybride, binaire)|/user.png
+i |null
+0Journal recupere (log.txt)|/log.txt
+i |null
+iPas de client gopher ? Un menu, c'est juste du texte tabule :|null
+iprintf '\\r\\n' | nc __HOST__ __GOPHER_PORT__|null

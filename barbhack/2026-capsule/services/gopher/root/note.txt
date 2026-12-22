@@ -1,0 +1,18 @@
+Note de l'archiviste
+====================
+
+Le port 70 a porte tout le premier "web" avant le Web : menus imbriques,
+selecteurs, et deja des passerelles vers d'autres protocoles.
+
+La capsule finale vit en gemini, sur le port 1965 (l'annee du Gemini 3,
+premiere capsule spatiale a deux places — d'ou le nom du protocole).
+
+Adresse : gemini://__HOST__:__GEMINI_PORT__/
+
+Pas de client gemini ? `openssl` suffit 
+la requête est une ligne : l'URL absolue en CRLF, on va pas y passer la nuit...
+
+printf 'gemini://__HOST__:__GEMINI_PORT__/\r\n' "__HOST__" | openssl s_client -quiet -connect __HOST__:__GEMINI_PORT__
+
+Un dernier conseil : la-bas, ne te fie pas a ce que ton client AFFICHE.
+Lis ce que le protocole TRANSPORTE.

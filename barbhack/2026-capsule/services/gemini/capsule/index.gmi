@@ -1,0 +1,40 @@
+# La Capsule — La Pizzeria (gemini://__HOST__:__GEMINI_PORT__)
+
+Tu as remonté toute la frise : finger (1971), SMTP/POP3 (1982-84), Usenet
+(1986), WAIS (1991), gopher (1991), et te voici en 2019. Récompense d'époque :
+chez nous, on commande la pizza PAR MAIL, comme au bon vieux temps.
+
+## La carte
+
+```menu de la pizzeria
+  Fugazzeta ............. oignons confits, mozza
+  Ligure ................ pesto, pommes de terre, haricots
+  Amatriciana ........... guanciale, pecorino, tomate
+  Gorgonzola ............ la bleue qui coule
+```
+
+> ★ OFFRE : toutes les 2 pizzas, un COUPON offert — remis AVEC ta 2e
+> livraison. (même expéditeur)
+
+Le coupon n'est ni sur cette carte ni devinable : il t'est remis par le
+pizzaiolo, uniquement avec ta 2e pizza. Commande, et lis bien la livraison.
+
+## Comment commander (par mail, évidemment)
+
+Passe 2 commandes avec le MÊME expéditeur pour déclencher l'offre :
+
+destinataire pizza@capsule.lan
+subject : ORDER
+dans le corps ton choix : pizza: <PIZZA NAME>
+
+Puis relève ta livraison en POP3 (RFC 1939), boîte « __POP3_USER__ » / « __POP3_PASS__ » :
+USER __POP3_USER__
+PASS __POP3_PASS__
+
+Le pizzaiolo t'indiquera OÙ réclamer ta pizza offerte. Muni de ton coupon.
+
+## Fin de la frise ?
+
+Presque. Commande tes pizzas, lis la réponse, et va réclamer ta pizza offerte.
+> Depuis un certain 22 mai 2010, la pizza la plus chère de l'histoire se
+> paie ici en coupon - pas en 10 000 BTC.

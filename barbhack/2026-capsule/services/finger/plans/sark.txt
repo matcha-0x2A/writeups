@@ -1,0 +1,24 @@
+Login: sark                             Name: Sark
+Directory: /grid/system                 Shell: /bin/sh
+Fonction : commandant, force du MCP     Statut : loyal au systeme
+
+Plan:
+  Programme de haut rang au service direct du Master Control Program,
+  charge de faire respecter l'ordre sur la Grille et d'eliminer les
+  programmes non conformes -- dont Flynn, qu'il prend pour un simple
+  programme deviant sans savoir qu'il s'agit d'un utilisateur reel.
+
+  Commande le vaisseau de reconnaissance du MCP et supervise les jeux
+  ou sont forces les programmes captures. Sa loyaute ne vacille jamais
+  jusqu'a la chute de son maitre, moment ou il est lui-meme reduit a
+  presque rien -- consequence directe et immediate de la defaite du
+  MCP.
+
+  Dans le monde des utilisateurs, le meme acteur (David Warner) incarne
+  aussi le cadre d'ENCOM qui a vole le travail de Flynn -- meme
+  convention "programme = reflet de son createur" que pour Tron.
+
+Trouve sur la console de commandement : brb{s4rk_c0mm4nd3r_gr1d}
+
+--
+"You will each receive an identity disk." -- Sark

@@ -1,0 +1,23 @@
+Login: sebastian                        Name: J.F. Sebastian
+Directory: /home/tyrell/genetic-design  Shell: /bin/sh
+Fonction : genie genetique, Tyrell Corp Condition : syndrome de Mathusalem
+
+Plan:
+  Genie designer chez Tyrell, atteint d'un vieillissement accelere
+  (invente pour le film) qui lui interdit l'espace, comme aux
+  replicants -- point commun qui le rapproche d'eux plus que des autres
+  humains du recit. Vit seul dans un immense appartement du Bradbury
+  Building, entoure d'automates mecaniques qu'il a construits lui-meme :
+  une famille de substitution, litteralement fabriquee.
+
+  Heberge Pris sans savoir ce qu'elle est, seduit par sa detresse
+  apparente. Sert ensuite de porte d'entree a Roy Batty pour approcher
+  Tyrell -- flatte qu'un genie du jeu d'echecs veuille l'affronter en
+  personne, il ne voit pas venir la suite.
+
+  Son sort apres la scene chez Tyrell n'est jamais montre a l'ecran.
+
+Sur l'etabli, entre deux automates : brb{s3b4st14n_m4thus4l3m}
+
+--
+"I make friends." -- J.F. Sebastian, en parlant de ses automates

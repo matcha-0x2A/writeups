@@ -3,7 +3,8 @@
 # Writeup - La Capsule : 4n0th3r 5t0ry 4b0u7 p1zz4
 
 > ⚠️ **Spoilers complets.** Ce document résout le challenge de bout en bout.
-> Pour jouer sans triche, arrête-toi ici et va voir le brief du challenge (`docs/challenge.md` dans le dépôt du challenge).
+> Pour jouer sans triche, arrête-toi ici et va voir le brief du challenge ([`docs/challenge.md`](./docs/challenge.md)).
+> Pour lancer le challenge en local (Docker / Docker Compose), voir [`SETUP.md`](./SETUP.md).
 
 > 🍕 *Fun fact - le sous-titre est un clin d'œil au **Bitcoin Pizza Day** : le
 > 22 mai 2010, Laszlo Hanyecz paie **10 000 BTC pour 2 pizzas**, premier achat

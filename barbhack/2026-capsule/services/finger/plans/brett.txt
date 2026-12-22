@@ -1,0 +1,20 @@
+Login: brett                            Name: Brett
+Directory: /nostromo/engineering         Shell: /bin/sh
+Fonction : technicien                   Statut : disparu en salle des cables
+
+Plan:
+  Technicien en salle des machines, toujours avec Parker -- meme
+  contestation des parts de prime, meme approche pragmatique. Moins
+  bavard que Parker, mais du meme avis sur a peu pres tout.
+
+  Se porte volontaire pour retrouver Jones, le chat du bord, echappe
+  pendant la traque de la creature. Le retrouve -- puis autre chose
+  le retrouve, lui, dans la meme salle, entre chaines et vapeur.
+
+  Le dernier a avoir vu la forme adulte de la creature avant que le
+  reste de l'equipage ne sache seulement a quoi elle ressemble.
+
+Trouve accroche a un tuyau, hors de portee : brb{br3tt_j0n3s_th3_c4t}
+
+--
+"Here, kitty, kitty, kitty..." -- Brett, cherchant Jones

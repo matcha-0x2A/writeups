@@ -1,0 +1,32 @@
+From: crispin@washington.example (Mark Crispin)
+Newsgroups: comp.protocols.rfc
+Subject: RFC 748 -- TELNET RANDOMLY-LOSE, l'ancetre de toutes les blagues
+Message-ID: <748@capsule.lan>
+Date: Sat, 1 Apr 1978 00:01:00 GMT
+Organization: Le club du 1er avril
+X-Newsreader: readnews 1.1
+
+Avant la cafetiere, avant le pigeon : la RFC 748, 1er avril 1978. La toute
+premiere RFC-poisson.
+
+  "TELNET RANDOMLY-LOSE Option"
+
+Elle definit une option TELNET permettant au serveur de... perdre
+aleatoirement. Elle est ecrite dans le style le plus serieux du monde,
+avec sa negociation WILL/WON'T/DO/DON'T en bonne et due forme :
+
+      IAC WILL RANDOMLY-LOSE
+      IAC DO   RANDOMLY-LOSE
+
+Le texte precise que l'option est deja largement implementee sur ITS et
+Multics, et que "de nombreux systemes l'implementent sans meme l'avoir
+negociee". C'est la meilleure ligne de toute l'histoire des RFC : une
+pique contre la fiabilite des systemes de l'epoque, deguisee en standard.
+
+Depuis, la tradition du 1er avril ne s'est jamais arretee. Le reste du
+club dans l'article suivant.
+
+Grave dans la ROM : brb{rfc748_r4nd0mly_l0s3_1978}
+
+--
+"Ne negociez pas cette option. Elle est deja active."

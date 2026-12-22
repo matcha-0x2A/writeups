@@ -1,0 +1,58 @@
+From: archivist@capsule.lan (L'Archiviste)
+Newsgroups: comp.protocols.rfc,net.capsule.announce
+Subject: Bibliographie de la capsule (1/2) : de finger a gopher
+Message-ID: <biblio-1@capsule.lan>
+Date: Tue, 7 Apr 1987 11:02:00 GMT
+Organization: La Capsule
+X-Newsreader: rn 4.4
+
+Chaque etape de cette capsule implemente un vrai protocole, documente par
+une vraie RFC. Voici les references exactes, pour ceux qui veulent lire la
+source plutot que deviner. Premiere moitie de la frise.
+
+FINGER (1971) -- port 79
+  RFC 742  (dec. 1977) NAME/FINGER. La premiere ecriture du protocole que
+                       Les Earnest avait code en 1971 au SAIL.
+  RFC 1194 (nov. 1990) Finger User Information Protocol.
+  RFC 1288 (dec. 1991) idem, revision finale. C'est celle qu'on implemente.
+  A retenir : la requete est UNE ligne CRLF. Une ligne vide = "liste les
+  utilisateurs". Le prefixe /W demande le mode verbeux.
+
+NNTP (1986) -- port 119, vous y etes
+  RFC 977  (fev. 1986) Network News Transfer Protocol. Kantor & Lapsley.
+  RFC 1036 (dec. 1987) format des articles Usenet, dialecte de la RFC 822.
+  RFC 2980 (oct. 2000) les extensions courantes (XOVER, XHDR...) que tout
+                       le monde implementait sans standard.
+  RFC 3977 (oct. 2006) la refonte moderne, qui rend enfin officiel ce que
+                       les serveurs faisaient depuis quinze ans.
+  On implemente le sous-ensemble lecteur : GROUP, LISTGROUP, ARTICLE, HEAD,
+  BODY, STAT, NEXT, LAST, LIST, LIST NEWSGROUPS, CAPABILITIES, MODE READER.
+
+WAIS / Z39.50 (1991) -- port 210
+  ANSI/NISO Z39.50-1988   version 1 : c'est de l'ASN.1/BER, pas du texte.
+                          (v2 = Z39.50-1992, v3 = Z39.50-1995)
+  RFC 1625 (juin 1994)    WAIS over Z39.50-1988. Le pont entre le WAIS de
+                          Brewster Kahle (Thinking Machines) et la norme
+                          bibliotheconomique.
+  RFC 1729 (dec. 1994)    Using the Z39.50 Information Retrieval Protocol
+                          in the Internet Environment.
+  RFC 1738 (dec. 1994)    URL, section wais: .
+  C'est le seul protocole de la frise qui n'a plus AUCUN client moderne.
+  D'ou le client fourni avec le challenge. Les records sont du SUTRS
+  (Simple Unstructured Text Record Syntax) : du texte, enfin.
+
+GOPHER (1991) -- port 70
+  RFC 1436 (mars 1993) The Internet Gopher Protocol. Ecrit deux ans apres
+                       l'invention du truc a l'Universite du Minnesota.
+  RFC 4266 (nov. 2005) The gopher URI Scheme, quand il ne restait presque
+                       plus personne pour l'utiliser.
+  A retenir : un menu, c'est du texte tabule. Premier caractere = type
+  d'item (0 fichier, 1 menu, 3 erreur, 7 recherche, h lien URL:), puis
+  TAB selecteur TAB hote TAB port.
+
+Suite dans l'article 7 : gemini, SMTP, POP3, IRC.
+
+Tampon de la bibliotheque : brb{rfc_b1bl10_c4psul3_1}
+
+--
+"Le protocole survit a l'interface."

@@ -1,0 +1,21 @@
+Login: falken                           Name: Dr. Stephen Falken
+Directory: /norad/design                Shell: /bin/sh
+Fonction : concepteur du WOPR           Statut : retire, porte disparu
+
+Plan:
+  Informaticien qui a concu le WOPR pour le NORAD, dans l'espoir qu'une
+  machine puisse un jour prendre de meilleures decisions militaires que
+  des humains soumis a la pression et a l'emotion. Se retire de la vie
+  publique (officiellement porte disparu) apres la mort de son fils,
+  laissant derriere lui un acces cache au systeme sous le prenom de cet
+  enfant.
+
+  Retrouve par David et Jennifer, il refuse d'abord d'intervenir,
+  convaincu que l'espece humaine se dirige de toute facon vers sa
+  propre fin. Change d'avis quand le WOPR, livre a lui-meme, se met a
+  executer ses simulations sur les vrais systemes d'alerte du pays.
+
+Trouve dans les archives personnelles : brb{f4lk3n_wopr_d3sign3r}
+
+--
+"The only winning move is not to play." -- Falken, citant le WOPR

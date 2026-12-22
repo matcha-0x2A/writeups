@@ -1,0 +1,26 @@
+Login: muthur                           Name: MU/TH/UR 6000
+Directory: /nostromo/core               Shell: /bin/sh
+Fonction : ordinateur de bord            Statut : en veille prolongee
+
+Plan:
+  Ordinateur principal du remorqueur commercial Nostromo. Gere la
+  navigation, le support vie de l'equipage en sommeil cryogenique, et
+  execute les directives de la compagnie sans jamais les discuter --
+  y compris celles qu'elle ne partage pas avec l'equipage reveille.
+
+  Un ordre reste enfoui dans les journaux de bord, cite mais jamais
+  affiche en entier a qui le demande directement :
+    > REPONSE : ORDRE SPECIAL 937 -- CLASSIFIE
+
+  Un seul membre d'equipage a fini par le lire en entier, bien apres
+  tous les autres -- au prix de tout le reste. Derniere entree du
+  journal de bord avant coupure de la liaison :
+
+    "This is Ripley, last survivor of the Nostromo, signing off."
+
+Trouve dans le buffer d'etat : brb{muthur_6000_0nly_pr0t0c0l}
+
+--
+"Access denied." -- MU/TH/UR 6000, a quiconque insiste
+
+▓▒░×÷ÌÍÎÏâ‚¬Â± [transmission interrompue] ░▒▓

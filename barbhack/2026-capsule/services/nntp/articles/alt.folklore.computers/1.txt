@@ -1,0 +1,40 @@
+From: mcnealy@sun.example (un ancien de Mountain View)
+Newsgroups: alt.folklore.computers
+Subject: "We're the dot in .com" -- et la station en boite a pizza
+Message-ID: <sun-dot-com@capsule.lan>
+Date: Thu, 12 Nov 1998 21:40:00 GMT
+Organization: Stanford University Network, ce qu'il en reste
+X-Newsreader: tin 1.3
+
+Deux slogans, quinze ans d'ecart, et toute l'histoire de Sun entre les deux.
+
+1984, John Gage : "The Network Is The Computer."
+  Enonce a une epoque ou un ordinateur etait une boite posee sur un bureau
+  et rien d'autre. Le NFS, le NIS, le RPC, le diskless boot : tout Sun
+  decoule de cette phrase. Elle avait vingt ans d'avance et personne ne
+  s'en est rendu compte avant que ca s'appelle "le cloud".
+
+1998, la campagne d'affichage : "We're the dot in .com."
+  Le point. LE point. Celui entre le nom et le com. Sun vendait les
+  serveurs sur lesquels tournait la bulle, et le faisait savoir avec un
+  aplomb qu'on ne reverra pas. Pendant deux ans, chaque startup qui levait
+  des fonds achetait un E450 dans la foulee.
+
+Le detail que preferent les vieux : SUN = Stanford University Network. Le
+nom vient de la carte reseau que Bechtolsheim bricolait pour le campus.
+Une boite qui finira par valoir 200 milliards s'appelle comme un projet
+etudiant.
+
+Et le format des stations, tant qu'on y est. La SPARCstation 1, puis les
+IPC et IPX : plates, carrees, 40 cm de cote, 8 cm de haut. Tout le monde
+les appelait des "pizza box". Officiellement chez Sun aussi. On empilait
+les pizzas sur le bureau, on branchait le SCSI derriere, et ca tournait
+sept ans sans reboot.
+
+Cette capsule vend des pizzas et sert du reseau. On ne pouvait pas ne pas
+en parler.
+
+Sur le carton : brb{sun_th3_d0t_1n_d0tc0m}
+
+--
+Vendu a Oracle en 2010. Le point a survecu au reste.

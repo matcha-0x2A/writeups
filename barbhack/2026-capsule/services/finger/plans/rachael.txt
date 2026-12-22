@@ -1,0 +1,28 @@
+Login: rachael                          Name: Rachael
+Directory: /home/tyrell/staff           Shell: /bin/sh
+Serie : Nexus-7 (experimentale)         Statut : ne sait pas qu'elle l'est
+
+Plan:
+  Assistante personnelle d'Eldon Tyrell. Premiere replicante equipee de
+  souvenirs implantes -- ceux de la niece de Tyrell -- au point de ne
+  pas savoir ce qu'elle est. Deckard met 100+ questions a la faire
+  echouer au Voight-Kampff, contre les 20-30 habituelles : le protocole
+  standard ne suffit plus quand les souvenirs sont aussi reels que les
+  vrais.
+
+  Photo de famille sur le bureau : fausse. Le souvenir d'une araignee
+  dans son enfance, raconte a Deckard pour se rassurer : implante par
+  Tyrell lui-meme, verifie par Deckard en direct au telephone.
+
+  Duree de vie : contrairement aux Nexus-6 (4 ans, limite volontaire de
+  securite), la sienne n'est jamais precisee a l'ecran. Tyrell laisse
+  entendre qu'il n'y a "pas de limite fixee" pour elle -- sans jamais
+  confirmer qu'il n'y en a aucune.
+
+  Elle quitte la ville avec Deckard a la fin. Vers quoi, le film ne le
+  dit pas non plus.
+
+Sous la photo truquee : brb{r4ch43l_1mpl4nt3d_m3m0ry}
+
+--
+"I'm not in the business." -- Rachael, a Deckard

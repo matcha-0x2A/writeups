@@ -1,0 +1,24 @@
+Login: tyrell                           Name: Dr. Eldon Tyrell
+Directory: /home/tyrell/executive       Shell: /bin/csh
+Fonction : PDG, Tyrell Corporation      Devise : "More human than human"
+
+Plan:
+  Fondateur de la Tyrell Corporation, concepteur des Nexus-6. Vit tout
+  en haut de la pyramide-siege qui porte son nom, entoure de chouettes
+  mecaniques (le seul animal artificiel explicitement identifie comme
+  tel par un personnage dans le film -- un indice recurrent que rien
+  n'est garanti vivant ici).
+
+  Sa devise commerciale, "More human than human", resume tout le projet
+  Nexus : des replicants si proches de l'original qu'il a fallu leur
+  imposer une duree de vie de quatre ans, comme unique garde-fou.
+
+  Recoit Roy Batty en pleine nuit, esperant une reconciliation filiale
+  plutot qu'une confrontation. Tue par Batty dans sa propre chambre --
+  la seule fois du film ou le createur repond en personne a sa
+  creature.
+
+Grave sur le socle de la statue : brb{tyr3ll_m0r3_hum4n_th4n_hum4n}
+
+--
+"The light that burns twice as bright burns half as long." -- Tyrell

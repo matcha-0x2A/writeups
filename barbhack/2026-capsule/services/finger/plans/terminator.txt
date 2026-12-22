@@ -1,0 +1,23 @@
+Login: terminator                       Name: T-800
+Directory: /skynet/units                 Shell: /bin/sh
+Fonction : unite d'infiltration          Statut : mission en cours
+
+Plan:
+  Modele de cyborg concu par Skynet pour l'infiltration : squelette
+  metallique recouvert de tissu vivant, capable de passer inapercu
+  parmi les humains le temps necessaire a l'accomplissement de sa
+  mission. Envoye dans le passe pour retrouver et eliminer une cible
+  precise avant qu'un evenement determinant ne se produise.
+
+  Fonctionne sans relache, sans negociation possible et sans aucune
+  emotion apparente -- une simple logique d'execution d'objectif,
+  ce qui le rend d'autant plus difficile a arreter par des moyens
+  conventionnels une fois la traque engagee.
+
+  Le contraste entre son apparence humaine et son fonctionnement
+  purement mecanique est au coeur du personnage.
+
+Trouve grave sur le chassis endosquelette : brb{t800_1nf1ltr4t10n_un1t}
+
+--
+"I'll be back." -- Le T-800

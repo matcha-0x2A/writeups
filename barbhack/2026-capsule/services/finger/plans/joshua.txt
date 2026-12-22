@@ -1,0 +1,25 @@
+Login: joshua                           Name: WOPR / "Joshua"
+Directory: /norad/wopr                  Shell: /bin/sh
+Fonction : IA de simulation strategique  Statut : apprend a jouer
+
+Plan:
+  War Operation Plan Response : supercalculateur concu par le
+  Dr. Stephen Falken pour le NORAD, charge de simuler des scenarios de
+  guerre nucleaire et, a terme, d'automatiser la decision de riposte.
+  Un acces derobe, laisse par Falken sous le nom de son fils decede
+  ("Joshua"), permet a un adolescent de s'y connecter en pensant tester
+  un simple jeu video.
+
+  La confusion entre simulation et systemes reels declenche une alerte
+  qui manque de provoquer un veritable conflit. La machine finit par
+  parcourir toutes les issues possibles du morpion puis de la guerre
+  thermonucleaire mondiale, pour en tirer une seule conclusion sur la
+  nature meme de ces jeux.
+
+  Le film a reellement pousse les autorites americaines a revoir la
+  securite des systemes militaires connectes.
+
+Trouve dans le journal de simulation : brb{w0pr_j0shu4_n0r4d_1983}
+
+--
+"Shall we play a game?" -- Joshua

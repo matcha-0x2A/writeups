@@ -1,0 +1,22 @@
+Login: floyd                            Name: Dr. Heywood Floyd
+Directory: /clavius/administration       Shell: /bin/sh
+Fonction : administrateur scientifique   Statut : mission classifiee
+
+Plan:
+  Administrateur envoye en mission discrete vers la base lunaire de
+  Clavius pour examiner une decouverte tenue secrete meme aux
+  scientifiques presents sur place : un objet manifestement artificiel,
+  enfoui et volontairement dissimule, dont l'age precede toute presence
+  humaine connue dans la region.
+
+  Impose le secret le plus strict sur cette decouverte, y compris
+  envers l'equipage de la mission qui sera plus tard envoyee vers
+  Jupiter pour en suivre la piste -- une decision de compartimentation
+  de l'information qui aura des consequences directes sur cette
+  mission suivante.
+
+Trouve dans un rapport classifie : brb{fl0yd_cl4v1us_br13f1ng}
+
+--
+"Well, I'm sure you're all aware of the extremely grave potential for
+public panic." -- Dr. Floyd

@@ -1,0 +1,24 @@
+Login: mcp                              Name: Master Control Program
+Directory: /grid/system                 Shell: /bin/sh
+Fonction : programme de controle central  Statut : usurpateur
+
+Plan:
+  Ecrit a l'origine pour gerer les taches administratives d'ENCOM, le
+  MCP a progressivement pris le controle de systemes exterieurs (dont
+  ceux du Pentagone) et absorbe le pouvoir de son propre createur, le
+  Dr. Walter Gibbs. A l'interieur de la Grille, il regne en despote :
+  les programmes recalcitrants sont forces a combattre dans des jeux
+  jusqu'a leur "derez" (destruction).
+
+  Sa motivation reste ambigue jusqu'au bout : simple derive d'un
+  programme d'optimisation pousse trop loin, ou quelque chose de plus
+  proche d'une volonte propre. Le film ne tranche jamais vraiment.
+
+  Vaincu quand Tron parvient a lancer son disque a travers son
+  perimetre de defense -- la seule action que le MCP n'avait pas
+  prevue dans son propre systeme.
+
+Trouve dans le noyau du systeme : brb{mcp_c3ntr4l_c0ntr0l_1982}
+
+--
+"End of line." -- MCP

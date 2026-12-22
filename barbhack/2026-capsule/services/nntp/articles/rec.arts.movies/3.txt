@@ -1,0 +1,27 @@
+From: archivist@capsule.lan (L'Archiviste)
+Newsgroups: rec.arts.movies
+Subject: WarGames (1983) — resume sans spoil
+Message-ID: <wargames1983@capsule.lan>
+Date: Fri, 03 Jun 1983 00:01:00 GMT
+Organization: La Capsule
+X-Newsreader: rn 4.4
+
+Un lyceen doue en informatique cherche a se connecter au serveur d'un
+editeur de jeux video pour tester ses derniers titres en avant-premiere.
+Il tombe sur un systeme qui n'a rien a voir avec des jeux video : un
+supercalculateur militaire charge de simuler (et, le cas echeant, de
+declencher) des scenarios de conflit nucleaire. Ce qu'il croit etre une
+partie ordinaire ne l'est pas du tout, et la frontiere entre simulation
+et realite s'efface plus vite qu'il ne l'imagine.
+
+Realisation : John Badham. Sorti en pleine Guerre froide, le film a
+reellement influence la reflexion americaine sur la cybersecurite des
+systemes militaires -- Reagan lui-meme s'en serait inquiete apres l'avoir
+vu.
+
+Bruit de fond en direct (pas de spoil, juste l'ambiance) : irc __HOST__ #wargames
+
+Affiche sur l'ecran du terminal : brb{w4rg4m3s_n0r4d_1983}
+
+--
+"Le protocole survit a l'interface."

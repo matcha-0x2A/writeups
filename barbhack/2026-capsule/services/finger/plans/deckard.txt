@@ -1,0 +1,24 @@
+Login: deckard                          Name: Rick Deckard
+Directory: /home/lapd/blade-runners     Shell: /bin/sh
+Badge LAPD : 4-17-06-2-3-9-0-1          Statut : incertain
+
+Plan:
+  Ancien blade runner de la Police de Los Angeles, rappele de force par
+  le capitaine Bryant pour "retirer" (executer) quatre replicants Nexus-6
+  en fuite : Roy Batty, Pris, Zhora, Leon Kowalski.
+
+  Numero de dossier : le film ne lui en donne pas -- c'est precisement
+  le point. Deckard n'a jamais passe le test Voight-Kampff a l'ecran.
+  Gaff, en revanche, semble savoir quelque chose. La licorne en origami
+  laissee sur le pas de sa porte (scene finale du Final Cut, 2007) fait
+  echo au reve de licorne de Deckard, jamais raconte a personne d'autre
+  que lui-meme -- sauf si ses souvenirs, comme ceux de Rachael, sont
+  eux aussi implantes.
+
+  Le film ne tranche jamais. Ridley Scott, si -- en interview -- mais
+  le montage ne prouve rien de definitif. C'est le point.
+
+Colle sur le miroir de la salle de bain : brb{d3ck4rd_h3_kn0ws}
+
+--
+"I've done questionable things." -- Deckard, Final Cut

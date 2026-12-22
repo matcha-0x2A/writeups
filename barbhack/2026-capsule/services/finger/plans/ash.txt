@@ -1,0 +1,24 @@
+Login: ash                              Name: Ash
+Directory: /nostromo/science             Shell: /bin/sh
+Fonction : officier scientifique        Statut : demonte
+
+Plan:
+  Officier scientifique du Nostromo, charge d'analyser la forme de vie
+  ramenee a bord. Insiste a plusieurs reprises pour laisser la creature
+  entrer malgre le protocole de quarantaine, invoquant des raisons
+  scientifiques qui semblent, sur le moment, seulement excessives.
+
+  La raison veritable de son insistance n'apparait qu'apres son
+  demontage accidentel : il s'agit en realite d'un androide, place a
+  bord avec des ordres secrets de la compagnie donnant priorite absolue
+  a la recuperation de l'organisme, l'equipage etant explicitement
+  qualifie de secondaire.
+
+  Sa tete, encore active un temps apres le demontage, livre les
+  dernieres informations utiles a l'equipage -- avec une froideur qui
+  contraste avec l'urgence de la situation.
+
+Trouve dans le rapport d'incident : brb{4sh_4ndr0id3_pr0t0c0l3}
+
+--
+"I admire its purity." -- Ash

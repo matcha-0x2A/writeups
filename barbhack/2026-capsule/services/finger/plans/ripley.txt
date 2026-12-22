@@ -1,0 +1,23 @@
+Login: ripley                           Name: Ellen Ripley
+Directory: /nostromo/crew               Shell: /bin/sh
+Fonction : officier, 3e classe          Statut : seule survivante
+
+Plan:
+  Officier a bord du remorqueur commercial Nostromo, rappele de son
+  sommeil cryogenique par un signal de detresse d'origine inconnue.
+  S'oppose seule, en pleine crise, a la procedure de quarantaine
+  violee par le reste de l'equipage pour laisser entrer un membre
+  contamine -- decision qui se revelera fatale pour presque tout le
+  monde a bord.
+
+  Se distingue par un sang-froid methodique plutot que par la force :
+  elle observe, calcule, et applique les procedures d'urgence a la
+  lettre quand tous les autres improvisent. Decouvre trop tard que
+  l'ordinateur de bord et la compagnie qui l'emploie considerent
+  l'equipage comme sacrifiable face a la valeur scientifique de la
+  menace.
+
+Trouve dans le journal de bord : brb{r1pl3y_n0str0m0_surv1v0r}
+
+--
+"Get away from her, you bitch!" -- Ripley (film suivant)

@@ -1,0 +1,48 @@
+From: archivist@capsule.lan (L'Archiviste)
+Newsgroups: comp.protocols.rfc
+Subject: Le reste du club du 1er avril (digest)
+Message-ID: <aprilfools@capsule.lan>
+Date: Fri, 1 Apr 1994 00:01:00 GMT
+Organization: La Capsule
+X-Newsreader: nn 6.5
+
+Compilation, pour ceux qui veulent la collection complete.
+
+  RFC 527  (1973) -- ARPAWOCKY. Du Lewis Carroll en langage ARPANET :
+                     "Twas brillig, and the Protocols..." La premiere
+                     RFC en vers.
+
+  RFC 968  (1985) -- "Twas the Night Before Start-up". Le poeme de Noel
+                     de l'ingenieur reseau, la veille d'une mise en prod.
+                     Toujours d'actualite.
+
+  RFC 1097 (1989) -- TELNET SUBLIMINAL-MESSAGE Option. Permet d'afficher
+                     des messages trop brefs pour etre percus consciemment.
+                     Applications suggerees : "OBEY THIS PROTOCOL".
+
+  RFC 1437 (1993) -- extension de MIME pour transmettre... des personnes.
+                     Type message/CPR. La section sur le reassemblage du
+                     destinataire a l'arrivee merite le detour.
+
+  RFC 2795 (2000) -- The Infinite Monkey Protocol Suite. Comment coordonner
+                     un parc de singes dactylographes pour produire les
+                     oeuvres completes de Shakespeare. Avec gestion des
+                     pannes de singe.
+
+  RFC 3251 (2002) -- Electricity over IP. Le transport de courant par
+                     datagramme. Rendement annonce optimiste.
+
+  RFC 3514 (2003) -- The Security Flag in the IPv4 Header, alias le "evil
+                     bit". Un bit dans l'en-tete IP que les paquets
+                     malveillants doivent mettre a 1. Le pare-feu se
+                     resume alors a une ligne. Signee Steve Bellovin,
+                     qui savait exactement ce qu'il faisait.
+
+  RFC 8962 (2020) -- "Establishing the Protocol Police". La police des
+                     protocoles n'existe pas. C'est officiel, c'est ecrit
+                     dans une RFC.
+
+Coupon de fidelite du club : brb{4pr1l_f00ls_rfc_club}
+
+--
+Toute vieille blague sera reproposee sous un autre numero. (RFC 1925, 11)

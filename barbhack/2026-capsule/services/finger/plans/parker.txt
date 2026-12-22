@@ -1,0 +1,21 @@
+Login: parker                           Name: Parker
+Directory: /nostromo/engineering         Shell: /bin/sh
+Fonction : chef mecanicien              Statut : membre d'equipage
+
+Plan:
+  Chef mecanicien du Nostromo, avec Brett le plus critique vis-a-vis de
+  la hierarchie de la mission -- notamment sur la question des parts de
+  prime, censees etre egales pour tout l'equipage mais visiblement
+  reparties autrement pour les postes techniques.
+
+  Pragmatique avant tout : une fois le danger a bord confirme, c'est
+  lui qui pousse le plus fort pour des solutions directes et
+  immediates plutot que pour les procedures scientifiques prudentes
+  preferees par l'officier Ash. Cette approche frontale ne suffira
+  pas face a une menace dont personne, a bord, ne comprend encore
+  vraiment la nature.
+
+Trouve dans la salle des machines : brb{p4rk3r_ch13f_3ng1n33r}
+
+--
+"I don't want any more Science Officers on this ship." -- Parker

@@ -1,0 +1,33 @@
+From: postel@isi.example (J. Postel)
+Newsgroups: comp.protocols.rfc
+Subject: RFC 863 -- Discard Protocol, le service qui jette tout
+Message-ID: <863@capsule.lan>
+Date: Sat, 1 May 1983 00:01:00 GMT
+Organization: Internet Engineering Note
+X-Newsreader: rn 4.4
+
+Publiee en mai 1983, la RFC 863 decrit un des services les plus simples
+jamais standardises : DISCARD. Un serveur DISCARD ecoute sur le port 9
+(TCP comme UDP), accepte tout ce qu'on lui envoie, et ne fait STRICTEMENT
+rien avec -- aucune reponse, aucun accuse de reception, aucune trace.
+Les donnees disparaissent, point final. C'etait a l'origine un outil de
+diagnostic reseau : envoyer du trafic quelque part pour tester une liaison
+sans se soucier de ce que l'autre bout doit faire de la reponse, puisqu'il
+n'y en a pas.
+
+Le texte integral de la RFC tient dans un paragraphe. Ca reste, encore
+aujourd'hui, l'exemple canonique du service "le plus simple possible" dans
+tous les cours de reseaux qui l'enseignent aux cotes d'ECHO (port 7) et
+CHARGEN (port 19).
+
+Sur cette capsule, le port 9 ne se contente pas de jeter ce qu'on lui
+envoie en silence -- quand il repond, il tourne en boucle, tout seul, sans
+jamais s'arreter, quoi qu'on lui envoie ou non. Une reference a une autre
+machine qui n'a jamais su s'arreter de jouer, jusqu'a comprendre qu'il
+valait peut-etre mieux pas. Encore faut-il qu'il soit deja reveille : ce
+genre de service dort tant que rien ne l'a fait sortir du silence.
+
+Trouve dans les notes de dechargement : brb{d1sc4rd_p0rt_9_1983}
+
+--
+"The only winning move is not to play." -- (voir ailleurs sur ce reseau)

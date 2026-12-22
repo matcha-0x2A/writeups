@@ -1,0 +1,52 @@
+From: floppy@bbs.example (celui qui a fait les disquettes)
+Newsgroups: alt.folklore.computers
+Subject: Slackware 2.0 -- installer Linux en 1994, disquette par disquette
+Message-ID: <slack2-floppies@capsule.lan>
+Date: Wed, 20 Jul 1994 23:15:00 GMT
+Organization: Un 486DX2/66 et beaucoup de patience
+X-Newsreader: tin 1.2
+
+Slackware 2.0 est sortie ce mois-ci, avec le noyau Linux 1.0.9. Recit
+d'installation, pour les archives.
+
+D'abord, se procurer les images. Trois options : le CD-ROM du magazine
+(20 francs, mais le lecteur ATAPI n'est pas reconnu au boot, donc inutile),
+FTP a 2400 bauds chez un ami qui a un modem plus rapide, ou la pile de
+disquettes du copain du club. J'ai pris la pile.
+
+Ensuite, les series. Slackware ne s'installe pas, elle se COMPOSE :
+
+  A     le systeme de base, celui sans lequel rien ne demarre
+  AP    les applications sans X
+  D     le developpement : gcc, make, les includes
+  E     GNU Emacs, une serie a lui tout seul, evidemment
+  F     les FAQ
+  N     le reseau : TCP/IP, sendmail, uucp, le client news
+  T     TeX, pour ceux qui redigent une these
+  X     XFree86
+  XAP   les applications X
+  Y     les jeux en mode texte
+
+Compte une trentaine de disquettes si tu prends tout. Chacune est lue,
+verifiee, ejectee, la suivante inseree. Il y en aura une de defectueuse.
+Il y en a TOUJOURS une de defectueuse, et c'est toujours dans la serie A.
+
+Puis LILO, qu'il faut installer en repondant a des questions dont on ne
+comprend aucune, en sachant que se tromper rend la machine non
+demarrable et le MS-DOS de la famille inaccessible. Ambiance.
+
+Enfin XFree86, et le vrai danger de l'epoque : le Modeline. On editait
+XF86Config a la main, en recopiant des frequences de balayage depuis un
+fichier texte, pour un moniteur a frequence fixe. Un mauvais chiffre et
+le moniteur ne "clignote" pas : il siffle, il fume, il meurt. La doc le
+disait en majuscules. On le faisait quand meme.
+
+Note de 2024 : Slackware existe toujours, meme mainteneur, Patrick
+Volkerding, depuis juillet 1993. C'est la plus vieille distribution
+Linux encore vivante. Elle n'a toujours pas de gestionnaire de
+dependances, et c'est un choix.
+
+Ecrit au feutre sur la disquette 1 : brb{sl4ckw4r3_2_s3r13_A_d1sk3tt3}
+
+--
+"Si tu ne sais pas ce que fait ce paquet, ne l'installe pas." -- doc Slackware

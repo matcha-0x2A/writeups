@@ -1,0 +1,44 @@
+From: grumpy@admin.example (un sysadmin de 1993)
+Newsgroups: alt.folklore.computers
+Subject: Solaris 2, ou le jour ou /usr/ucb est devenu une reserve d'indiens
+Message-ID: <solaris-schisme@capsule.lan>
+Date: Mon, 15 Mar 1993 08:22:00 GMT
+Organization: Salle machine, sous-sol
+X-Newsreader: rn 4.4
+
+Pour les jeunes qui arrivent : oui, il y a eu un AVANT et un APRES.
+
+AVANT : SunOS 4.1.3. Du BSD. Propre, previsible, documente par des gens
+qui s'en servaient. `ps aux`. `lpr`. /etc/rc.local ou l'on mettait ce
+qu'on voulait. Une machine se comprenait en une apres-midi.
+
+APRES : Solaris 2, alias SunOS 5, alias System V Release 4. Sun a jete son
+heritage BSD pour l'Unix d'AT&T, et on a tous du reapprendre a marcher :
+
+  ps aux          ->  ps -ef
+  lpr             ->  lp
+  /etc/rc.local   ->  /etc/rc2.d/S99cequetuveux, avec le lien symbolique
+                      qui va bien, dans le bon runlevel, avec le bon numero
+  ifconfig -a     ->  ifconfig -a (celui-la, ils l'ont laisse, merci)
+  NIS             ->  NIS+, dont la doc faisait 400 pages et dont personne
+                      n'a jamais compris le modele de securite
+
+Et le monument : /usr/ucb. Le repertoire ou Sun a parque les commandes BSD
+pour que les vieux scripts survivent. On y mettait le PATH en premier et on
+faisait semblant que rien n'avait change. Certains l'ont fait pendant dix
+ans. J'en connais qui le font encore.
+
+Le pire, c'est que SVR4 avait raison sur presque tout : les paquets
+(pkgadd), les runlevels propres, /proc structure. Ca ne l'a pas empeche
+d'etre vecu comme une punition collective. La verite 11 de la RFC 1925
+marche dans les deux sens : parfois la vieille idee revient, et parfois
+c'est la nouvelle qu'on vous impose.
+
+Note tardive, 2005 : Solaris 10 arrive avec DTrace, ZFS et les zones.
+Trois idees en avance de dix ans sur tout le monde, dans un systeme que
+plus personne ne voulait acheter. C'est ca, le folklore informatique.
+
+Colle sous le clavier : brb{s0l4r1s_usr_ucb_f0r3v3r}
+
+--
+"Ce n'est pas un bug, c'est SVR4."

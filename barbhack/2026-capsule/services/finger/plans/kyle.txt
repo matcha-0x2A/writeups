@@ -1,0 +1,26 @@
+Login: kyle                             Name: Kyle Reese
+Directory: /resistance/soldiers          Shell: /bin/sh
+Fonction : soldat de la Resistance       Statut : volontaire, envoye dans le passe
+
+Plan:
+  Soldat de la Resistance humaine dans un futur ravage par la guerre
+  contre les machines. Se porte volontaire pour etre envoye dans le
+  passe, sans arme ni ressources autres que ce qu'il peut emporter sur
+  lui, avec pour seule mission de proteger la cible que Skynet a
+  envoye un cyborg pour eliminer.
+
+  Arrive dans une epoque qu'il ne connait que par les recits d'un
+  monde encore intact, et doit convaincre en urgence une inconnue que
+  la menace qui la poursuit est bien reelle -- une tache presque aussi
+  difficile que d'echapper au cyborg lui-meme.
+
+  Sur lui, une seule chose depuis le futur : une photographie froissee,
+  usee a force d'avoir ete regardee. Le visage qui y figure est la
+  raison pour laquelle il s'est porte volontaire pour ce voyage sans
+  retour -- une preuve qu'aucune machine ne peut fabriquer, pliee et
+  repliee dans une poche jusqu'a l'autre bout du temps.
+
+Trouvee froissee dans sa poche : brb{kyl3_p0ck3t_ph0t0_pr00f}
+
+--
+"Come with me if you want to live." -- variante reprise par un autre personnage du meme film

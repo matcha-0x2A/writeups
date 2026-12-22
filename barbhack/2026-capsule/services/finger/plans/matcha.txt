@@ -1,0 +1,61 @@
+[__HOST__]
+Login name: matcha                      In real life: Mathieu 'Matcha' C.
+Directory: /home/matcha                 Shell: /bin/tcsh
+On since Apr  6 09:02 on ttyp0, 42 hours idle
+Mail: Unread: 1664
+Mail forwarded to mat@offthefrmae.art
+
+Project:
+
+  mmmm  mmmmmm mmmmmm       mmmmmmm m    m mmmmmm
+ m"  "m #      #               #    #    # #
+ #    # #mmmmm #mmmmm          #    #mmmm# #mmmmm
+ #    # #      #               #    #    # #
+  #mm#  #      #               #    #    # #mmmmm
+
+ mmmmmm mmmmm    mm   m    m mmmmmm
+ #      #   "#   ##   ##  ## #
+ #mmmmm #mmmm"  #  #  # ## # #mmmmm
+ #      #   "m  #mm#  # "" # #
+ #      #    " #    # #    # #mmmmm
+
+  Sceller des protocoles morts dans une capsule et regarder qui sait
+  encore les ouvrir. Celle-ci, c'est la mienne. Mais il semblerais
+  que MO/▓▒░ÿþ¤×ûÿ��������Ã¢â€ž� 
+
+Plan:
+
+   .--------------------------------
+   |
+   |  m    m   mm  mmmmmmm   mmm  m    m   mm
+   |  ##  ##   ##     #    m"   " #    #   ##
+   |  # ## #  #  #    #    #      #mmmm#  #  #
+   |  # "" #  #mm#    #    #      #    #  #mm#
+   |  #    # #    #   #     "mmm" #    # #    #
+   |
+   '--------------------------------
+
+  Le nom deborde du cadre. C'est fait expres, c'est le principe de la
+  maison : ce qui est interessant est toujours un peu en dehors.
+
+  Trois regles que je ne negocie pas :
+
+    1. Un protocole n'est pas mort tant qu'on peut encore le parler
+       a la main. finger a cinquante ans et tient en une ligne CRLF.
+       Il n'a besoin ni de client, ni de compte, ni de permission.
+
+    2. Ce qui se grep ne vaut rien. Le vrai prix se ramasse en se
+       levant de sa chaise.
+
+    3. On ne DONNE pas un flag. On le DELIVRE.
+
+  Si tu cherches par ou commencer, ce n'est pas chez moi :
+  finger archivist@__HOST__ -- c'est lui qui tient les archives.
+  Moi je tiens la porte.
+  
+  Courrier : mat@offthefrmae.art  (les 1664 non lus attendront)
+
+  Souvenir de l'atelier : brb{m4tch4_0ff_th3_fr4m3}
+
+--
+"Le protocole survit a l'interface. Le cadre, lui, se depasse."

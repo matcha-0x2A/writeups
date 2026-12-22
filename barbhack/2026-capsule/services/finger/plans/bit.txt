@@ -1,0 +1,21 @@
+Login: bit                              Name: Bit
+Directory: /grid/programs               Shell: /bin/sh
+Fonction : programme compagnon          Statut : oui / non
+
+Plan:
+  Le plus petit programme de la Grille, et le plus simple : Bit ne
+  peut s'exprimer que par "oui" ou par "non" (litteralement, en
+  changeant de forme entre une sphere claire et une sombre). Accompagne
+  Flynn tout au long de son parcours comme guide et compagnon fidele,
+  malgre ce vocabulaire minimal.
+
+  Le nom n'est pas un hasard : un bit informatique n'a lui aussi que
+  deux etats possibles. Le personnage est une blague de programmeur
+  rendue litteralement visible a l'ecran, des annees avant que ce genre
+  de clin d'oeil ne devienne courant dans la science-fiction
+  informatique.
+
+Trouve grave en binaire : brb{b1t_y3s_n0_c0mp4ni0n}
+
+--
+"Yes. No." -- Bit, l'integralite de son vocabulaire

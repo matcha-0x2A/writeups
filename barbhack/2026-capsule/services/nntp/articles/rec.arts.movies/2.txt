@@ -1,0 +1,27 @@
+From: archivist@capsule.lan (L'Archiviste)
+Newsgroups: rec.arts.movies
+Subject: TRON (1982) — resume sans spoil
+Message-ID: <tron1982@capsule.lan>
+Date: Fri, 09 Jul 1982 00:01:00 GMT
+Organization: La Capsule
+X-Newsreader: rn 4.4
+
+Un programmeur qui soupconne son ancien employeur de lui avoir vole son
+travail s'introduit dans le systeme informatique de l'entreprise pour
+en avoir le coeur net. Un scanner experimental le numerise litteralement
+a l'interieur de la machine, ou il se retrouve projete dans un monde
+peuple de "programmes" -- des entites qui vivent, luttent et obeissent
+(ou desobeissent) a leurs "utilisateurs". Pour en ressortir vivant, il
+doit survivre aux jeux de la Grille, controlee par un programme central
+qui n'aime pas beaucoup les utilisateurs.
+
+Realisation : Steven Lisberger. Pionnier des effets numeriques au
+cinema : une bonne partie des sequences a l'interieur de l'ordinateur
+utilise des images de synthese, du jamais-vu a cette echelle en 1982.
+
+Bruit de fond en direct (pas de spoil, juste l'ambiance) : irc __HOST__ #tron
+
+Trouve sur un disque d'identite : brb{tr0n_gr1d_1982}
+
+--
+"Le protocole survit a l'interface."

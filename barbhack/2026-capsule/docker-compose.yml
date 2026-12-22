@@ -1,0 +1,64 @@
+# La Capsule — une frise chronologique de protocoles oublies, jouable.
+# finger (1971) -> NNTP (1986) -> WAIS (1991) -> gopher (1991) -> gemini (2019)
+#
+#   PUBLIC_HOST=capsule.example.org docker compose up --build
+#
+# PUBLIC_HOST est l'hote que les joueurs contactent ; il est injecte dans les
+# indices de chaque etape pour que la chaine pointe au bon endroit.
+#
+# Un seul conteneur pour les 7 services (voir Dockerfile + run.py a la
+# racine) : plus simple a lever/deplacer (une seule image, un seul
+# `docker compose up`), au prix de perdre l'isolation par service — si l'un
+# plante, run.py arrete tout le monde plutot que de laisser tourner une
+# frise a moitie cassee en silence.
+
+services:
+  capsule:
+    build: .
+    environment:
+      PUBLIC_HOST: ${PUBLIC_HOST:-localhost}
+      NNTP_PORT: "119"
+      FINGER_PORT: "79"
+      WAIS_PORT: "210"
+      GOPHER_PORT: "70"
+      GEMINI_PORT: "1965"
+      SMTP_PORT: "25"
+      POP3_PORT: "110"
+      POP3_USER: "client"
+      POP3_PASS: "pizza"
+      IRC_PORT: "6667"
+      IRC_CHAN: "#FR33-P1ZZ4"
+      IRC_BOT: "p1zz4-b0t"
+      COUPON: "P1ZZ4-0BEA6B"
+      # Le vrai flag, rendu par le bot IRC sur bon coupon + bon USER. Voir
+      # REAL_FLAG dans services/irc/server.py.
+      REAL_FLAG: ${REAL_FLAG:-BRB{F1n4lly_1_d3c1d3_70_ch4ng3_y0u_f0und_7h3_r34l_p1zz4_4nn4n4s_fl4g}}
+    # 9000 (AE-35, style HAL) et 9 (discard, RFC 863) dorment jusqu'aux
+    # 1er/2e echecs IRC (coupon faux ou bon coupon/mauvais USER) -- voir
+    # announce_failure_ports() dans services/irc/server.py. Fermes avant,
+    # ouverts apres, dans cet ordre. Deux impasses assumees, aucun des deux
+    # ne mene a rien.
+    ports:
+      - "119:119"
+      - "79:79"
+      - "210:210"
+      - "70:70"
+      - "1965:1965"
+      - "25:25"
+      - "110:110"
+      - "6667:6667"
+      - "9:9"
+      - "9000:9000"
+    volumes:
+      - gemini-certs:/certs
+      - ./coupon-state:/coupon-state
+    restart: unless-stopped
+
+volumes:
+  gemini-certs:
+  # coupon-state n'est PAS un volume nomme : c'est un bind-mount (./coupon-state),
+  # lu par mail (le sert) et irc (le valide, le retire au STRIKE_LIMIT-eme
+  # "Repliquant demasque" -- USER errone sur coupon correct -- et en regenere un
+  # nouveau). Ecriture atomique cote irc (os.replace). Le bind-mount n'est plus
+  # strictement necessaire au partage entre process (meme conteneur desormais),
+  # mais reste pratique pour lire/reinitialiser le coupon depuis l'hote.

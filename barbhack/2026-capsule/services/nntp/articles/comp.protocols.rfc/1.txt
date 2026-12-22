@@ -1,0 +1,42 @@
+From: waitzman@bbn.example (D. Waitzman)
+Newsgroups: comp.protocols.rfc
+Subject: RFC 1149 -- IP over Avian Carriers (le pigeon voyageur)
+Message-ID: <1149@capsule.lan>
+Date: Sun, 1 Apr 1990 00:01:00 GMT
+Organization: Le club du 1er avril
+X-Newsreader: rn 4.4
+
+Publiee le 1er avril 1990, la RFC 1149 "A Standard for the Transmission of
+IP Datagrams on Avian Carriers" definit serieusement le transport d'IP par
+pigeon voyageur.
+
+Extraits du modele :
+
+  * Le support est le PAPIER, l'encapsulation un rouleau de papier hexadecimal
+    scotche a la patte de l'oiseau.
+  * MTU : la taille d'un rouleau. Elastique.
+  * Le temps de vol est de l'ordre de plusieurs centaines de millisecondes...
+    par KILOMETRE.
+  * "Avian carriers can provide high delay, low throughput, and low altitude
+    service."
+  * Point fort reel : les collisions sont rares et se resolvent seules (les
+    oiseaux s'evitent). Point faible : les rapaces.
+
+La suite du dossier :
+
+  RFC 2549 (1er avril 1999) -- IP over Avian Carriers with Quality of Service.
+            Ajoute des classes de service. Pigeon voyageur avec QoS.
+  RFC 6214 (1er avril 2011) -- adaptation a IPv6. Le pigeon passe a 128 bits.
+
+Et ca a VRAIMENT tourne : le 28 avril 2001, le Bergen Linux User Group
+(Norvege) a implemente CPIP. 9 paquets envoyes, 4 recus (55% de perte),
+temps de reponse entre 3000 et 6000 millisecondes. Le ping le plus lent
+jamais publie, et il a fonctionne.
+
+  --- BLUG, avril 2001 ---
+  64 bytes from 10.0.3.1: icmp_seq=0 ttl=255 time=6165731.1 ms
+
+Souvenir du colombier : brb{rfc1149_p1g30n_v0y4g3ur}
+
+--
+"With sufficient thrust, pigs fly just fine." -- RFC 1925, verite n.3

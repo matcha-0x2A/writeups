@@ -1,0 +1,27 @@
+Login: batty                            Name: Roy Batty
+Directory: /home/nexus6/off-world       Shell: /bin/sh
+Serie : Nexus-6, modele combat          Incept : 08 janvier 2016
+
+Plan:
+  Leader du groupe de quatre Nexus-6 revenus illegalement sur Terre.
+  "Superieur en force et en agilite, au moins egal en intelligence aux
+  ingenieurs genetiques qui l'ont concu" (carton d'ouverture du film).
+  Duree de vie programmee : quatre ans. Il vient chercher plus.
+
+  Affronte Tyrell, son concepteur, et le tue -- pas par vengeance seule :
+  Tyrell n'a jamais eu le pouvoir de prolonger sa duree de vie, quoi que
+  Roy ait espere. La rencontre est aussi filiale que terrible.
+
+  Derniere scene : sauve Deckard de la chute plutot que de le laisser
+  mourir, puis meurt lui-meme, sa duree de vie expiree, sous la pluie.
+  Le monologue improvise par Rutger Hauer sur le tournage ("Tears in
+  rain") est devenu le texte le plus cite du film -- et n'etait pas
+  dans le script original.
+
+  Une colombe s'envole a l'instant de sa mort. Symbole appuye, jamais
+  explique -- comme beaucoup dans ce film.
+
+Vu s'envoler avec la colombe : brb{b4tty_t34rs_1n_r41n}
+
+--
+"All those moments will be lost in time, like tears in rain." -- Roy Batty
